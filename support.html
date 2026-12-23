@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Furlapse · Help</title>
+<style>
+  :root { color-scheme: light dark; --page: #F3F4EE; --text: #17130F; --card: #FFFFFF; --ball: #DDF247; }
+  @media (prefers-color-scheme: dark) { :root { --page: #17130F; --text: #F3F4EE; --card: #26211B; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; overflow-wrap: break-word; }
+  main { max-width: 680px; margin: 0 auto; padding: 40px 20px 72px; }
+  svg { display: block; height: 44px; margin-bottom: 24px; }
+  h1, h2 { font-weight: 900; line-height: 1.2; letter-spacing: -0.01em; }
+  h1 { font-size: min(36px, 8.6vw); margin: 0; -webkit-hyphens: auto; hyphens: auto; }
+  h2 { font-size: 21px; margin: 36px 0 8px; }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: inherit; font-weight: 600; }
+  .date { opacity: .7; margin: 4px 0 24px; }
+  .lead { background: var(--ball); color: #17130F; border-radius: 24px; padding: 20px 24px; margin: 24px 0; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 40px; }
+  nav a { background: var(--card); border-radius: 999px; padding: 6px 14px; font-size: 15px; text-decoration: none; }
+  nav a[aria-current] { background: var(--ball); color: #17130F; }
+  section:not([hidden]) + section { margin-top: 72px; }
+  footer { margin-top: 48px; font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="-128 -84 2545 804" role="img" aria-label="Furlapse"><path d="M122 171V172Q122 196 146 196H172C195.2 196 214 214.8 214 238C214 261.2 195.2 280 172 280H146Q122 280 122 304V546Q122 560 108 560H0V559.96Q-58.9 558.77 -89.28 522.32Q-120.19 485.23 -112.81 420.71Q-112.16 414.98 -109.36 409.93Q-106.56 404.89 -102.05 401.3Q-97.53 397.71 -91.98 396.12Q-86.44 394.53 -80.71 395.19Q-74.98 395.84 -69.93 398.64Q-64.89 401.44 -61.3 405.95Q-57.71 410.47 -56.12 416.02Q-54.53 421.56 -55.19 427.29Q-59.74 467.16 -44.72 485.18Q-31.53 501.01 0 501.94V171H122ZM0 -46C0 -68 14 -72 28 -58L82 -4Q86 0 92 0H118C148 0 152 26 180 26H208C234 26 246 42 246 68C246 98 228 112 200 112H146Q122 112 122 136V137H0ZM131 54C131 46.82 125.18 41 118 41C110.82 41 105 46.82 105 54C105 61.18 110.82 67 118 67C125.18 67 131 61.18 131 54Z" fill="currentColor"/><path d="M0 137H122V171H0V137Z" fill="#FF5A36"/><path d="M419.4 565.1Q341.9 565.1 299.4 526.4Q256.8 487.7 256.8 410.2V222.7H370.1V401.3Q370.1 417.9 374.6 431.7Q379 445.4 389.9 453.8Q400.8 462.1 419.4 462.1Q440.5 462.1 449.8 452.5Q459 442.9 461.3 428.5Q463.5 414.1 463.5 401.3V222.7H576.8V410.2Q576.8 492.8 534.2 529Q491.7 565.1 419.4 565.1ZM622.3 560V222.7H721.5L729.2 254.7Q742 236.2 757.4 227.8Q772.7 219.5 788.1 217.6Q803.4 215.7 816.2 215.7Q827.1 215.7 836.1 216Q845 216.3 847.6 217V326.4H825.8Q802.2 326.4 781.4 332.5Q760.6 338.6 748.1 355.5Q735.6 372.5 735.6 406.4V560ZM868.2 560V106.9H981.4V560ZM1134.5 565.1Q1110.8 565.1 1089.7 558.7Q1068.6 552.3 1052.2 539.5Q1035.9 526.7 1026.3 507.5Q1016.7 488.3 1016.7 462.1Q1016.7 423.7 1033 401.9Q1049.4 380.2 1077.2 369.9Q1105 359.7 1140.6 356.8Q1176.1 353.9 1214.5 353.9H1229.8Q1229.8 341.8 1224.1 332.2Q1218.3 322.6 1207.8 316.8Q1197.2 311 1181.8 311Q1171 311 1161 314.2Q1151.1 317.4 1144.7 322.9Q1138.3 328.3 1137 336H1024.4Q1028.2 304.6 1042.6 281.9Q1057 259.2 1079.4 244.8Q1101.8 230.4 1129.4 223.4Q1156.9 216.3 1187 216.3Q1236.9 216.3 1270.2 234.6Q1303.4 252.8 1320.4 289Q1337.4 325.1 1337.4 378.9V560H1233V515.8Q1216.4 540.8 1195.6 551Q1174.8 561.3 1157.8 563.2Q1140.9 565.1 1134.5 565.1ZM1165.2 478.7Q1181.2 478.7 1196.2 470.7Q1211.3 462.7 1221.2 450.6Q1231.1 438.4 1231.1 426.2V423.7H1168.4Q1160.7 423.7 1153.4 425.3Q1146 426.9 1140.6 430.1Q1135.1 433.3 1131.9 438.4Q1128.7 443.5 1128.7 451.2Q1128.7 460.2 1133.5 466.2Q1138.3 472.3 1146.6 475.5Q1155 478.7 1165.2 478.7ZM1382.9 688.6V222.7H1487.8L1493.6 259.8Q1516.6 234.9 1541 225.3Q1565.3 215.7 1596 215.7Q1644.6 215.7 1677.3 239Q1709.9 262.4 1726.6 301.8Q1743.2 341.1 1743.2 389.8Q1743.2 439.7 1725.6 479.4Q1708 519 1673.8 542.1Q1639.5 565.1 1590.2 565.1Q1570.4 565.1 1552.2 560.3Q1533.9 555.5 1519.5 547.8Q1505.1 540.2 1496.2 531.2V688.6ZM1567.2 462.1Q1592.8 462.1 1606.9 451.2Q1621 440.3 1626.4 424.3Q1631.8 408.3 1631.8 393.6Q1631.8 376.3 1625.4 359Q1619 341.8 1604.6 330.6Q1590.2 319.4 1565.3 319.4Q1542.2 319.4 1526.9 329.9Q1511.5 340.5 1503.8 356.8Q1496.2 373.1 1496.2 391Q1496.2 408.3 1503.5 424.6Q1510.9 441 1526.6 451.5Q1542.2 462.1 1567.2 462.1ZM1914.8 565.1Q1889.8 565.1 1864.2 559.4Q1838.6 553.6 1816.6 540.2Q1794.5 526.7 1779.1 503.4Q1763.8 480 1758.6 444.8H1873.2Q1875.8 453.1 1882.5 459.5Q1889.2 465.9 1899.1 469.4Q1909 473 1920.6 473Q1928.2 473 1934.3 471.7Q1940.4 470.4 1944.9 467.5Q1949.4 464.6 1951.6 460.8Q1953.8 457 1953.8 452.5Q1953.8 444.8 1948.4 441Q1943 437.1 1933.7 434.9Q1924.4 432.6 1912.2 430.1Q1902 427.5 1890.8 425.3Q1879.6 423 1868.7 420.5Q1843.8 414.7 1820.7 404.2Q1797.7 393.6 1783 373.8Q1768.2 353.9 1768.2 320.6Q1768.2 291.2 1781 271Q1793.8 250.9 1815 238.7Q1836.1 226.6 1861.4 221.1Q1886.6 215.7 1911 215.7Q1946.8 215.7 1977.8 227.2Q2008.9 238.7 2029.7 264.3Q2050.5 289.9 2055.6 332.2H1946.2Q1944.9 320.6 1933.7 314.2Q1922.5 307.8 1906.5 307.8Q1900.1 307.8 1894.6 309.1Q1889.2 310.4 1885 312.3Q1880.9 314.2 1878.6 317.4Q1876.4 320.6 1876.4 324.5Q1876.4 327 1878.3 330.6Q1880.2 334.1 1885 337Q1889.8 339.8 1897.5 341.8Q1916.7 346.2 1935.9 350.1Q1955.1 353.9 1974.3 358.4Q1995.4 362.9 2015.9 371.8Q2036.4 380.8 2050.2 399.4Q2063.9 417.9 2063.9 451.2Q2063.9 483.8 2050.5 505.9Q2037 528 2015 540.8Q1992.9 553.6 1966.6 559.4Q1940.4 565.1 1914.8 565.1ZM2251.5 565.1Q2199.7 565.1 2161 544.3Q2122.2 523.5 2100.8 485.1Q2079.4 446.7 2079.4 393.6Q2079.4 340.5 2101.1 300.5Q2122.9 260.5 2161.9 238.1Q2201 215.7 2252.8 215.7Q2289.9 215.7 2319.4 227.2Q2348.8 238.7 2369.9 260.5Q2391 282.2 2402.2 313Q2413.4 343.7 2413.4 382.1Q2413.4 393 2412.5 402.9Q2411.5 412.8 2409 423.7H2191.4Q2192.6 435.8 2199.4 446.7Q2206.1 457.6 2218.2 464Q2230.4 470.4 2249 470.4Q2264.3 470.4 2275.5 466.9Q2286.7 463.4 2293.8 457.6Q2300.8 451.8 2302.7 446.1H2413.4Q2404.5 487.7 2380.5 514.2Q2356.5 540.8 2322.9 553Q2289.3 565.1 2251.5 565.1ZM2307.2 350.1Q2307.2 340.5 2301.8 329.9Q2296.3 319.4 2283.8 312.3Q2271.4 305.3 2250.9 305.3Q2231 305.3 2218.2 312.3Q2205.4 319.4 2199.4 329.9Q2193.3 340.5 2193.3 350.1Z" fill="currentColor"/></svg>
+  <nav aria-label="Language">
+    <a href="#en" lang="en">English</a>
+    <a href="#es" lang="es">Español</a>
+    <a href="#pt-BR" lang="pt-BR">Português (Brasil)</a>
+    <a href="#fr" lang="fr">Français</a>
+    <a href="#de" lang="de">Deutsch</a>
+    <a href="#it" lang="it">Italiano</a>
+    <a href="#ja" lang="ja">日本語</a>
+    <a href="#ko" lang="ko">한국어</a>
+    <a href="#zh-Hant" lang="zh-Hant">繁體中文</a>
+    <a href="#nl" lang="nl">Nederlands</a>
+  </nav>
+  <section id="en" lang="en">
+    <h1>Help</h1>
+    <p class="lead">Write to <a href="mailto:castorsupport@gmail.com">castorsupport@gmail.com</a>. If something isn’t working, tell us your iPhone model and iOS version, and if you can, add a screenshot.</p>
+    <h2>The face isn’t where it should be</h2>
+    <p>In <strong>Flipbook</strong>, stop at that photo and tap the button at the top right. Move, zoom and rotate the photo with your fingers until the face fits the outline, then tap <strong>Done</strong>.</p>
+    <h2>The app doesn’t find today’s photos</h2>
+    <p>It can only search if it has access to Photos: check it in <strong>Settings</strong> ▸ <strong>Photo access</strong>. If you gave access to some photos only, it sees just those. You can always choose a photo from your library or take it with the camera.</p>
+    <h2>I missed a day</h2>
+    <p>In <strong>Today</strong>, tap yesterday’s frame on the strip of film and fill it in. For older days, use <strong>Add photos</strong> in <strong>Films</strong>: each photo goes to the day it was taken.</p>
+    <h2>A photo has the wrong date, or I want to remove it</h2>
+    <p>In <strong>Films</strong>, tap <strong>See photos</strong> and choose it. There you can change its date, line it up again or remove it.</p>
+    <h2>I want a film of just one summer</h2>
+    <p>In <strong>Films</strong>, tap the dates under the title and choose from when to when. It’s part of Premium.</p>
+    <h2>I have a new iPhone</h2>
+    <p>Your photos and films are stored only on your iPhone. They move to the new one when you transfer your data from iPhone to iPhone or restore a backup. Don’t delete the app before that: deleting it erases everything in it.</p>
+    <h2>I paid, but Premium isn’t active</h2>
+    <p>In <strong>Settings</strong>, tap <strong>Restore purchases</strong>. You need to be signed in with the Apple Account you bought it with.</p>
+    <h2>How do I cancel?</h2>
+    <p>In the app, <strong>Settings</strong> ▸ <strong>Manage the subscription</strong>, or in the iPhone’s Settings, tap your name and then Subscriptions. You keep Premium until the end of the year you paid for. Deleting the app doesn’t cancel it.</p>
+    <h2>What happens to my photos if I stop paying?</h2>
+    <p>Nothing is deleted. The limits of the free version come back, and if you return to Premium, everything opens again.</p>
+    <h2>Can I get a refund?</h2>
+    <p>Apple handles refunds: ask for yours at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    <h2>How do I add the widget?</h2>
+    <p><strong>Settings</strong> ▸ <strong>Widget</strong> explains it step by step. It’s part of Premium.</p>
+    <h2>What does the app count?</h2>
+    <p>Only what you allow, and never your photos. You can change it in <strong>Settings</strong> ▸ <strong>Anonymous statistics</strong>.</p>
+    <footer><a href="privacy.html#en">Privacy policy</a></footer>
+  </section>
+
+  <section id="es" lang="es">
+    <h1>Ayuda</h1>
+    <p class="lead">Escribe a <a href="mailto:castorsupport@gmail.com">castorsupport@gmail.com</a>. Si algo no funciona, dinos el modelo de tu iPhone y la versión de iOS y, si puedes, añade una captura de pantalla.</p>
+    <h2>La cara no está en su sitio</h2>
+    <p>En <strong>Flipbook</strong>, párate en esa foto y toca el botón de arriba a la derecha. Mueve, amplía y gira la foto con los dedos hasta que la cara encaje en la silueta y toca <strong>Listo</strong>.</p>
+    <h2>La app no encuentra las fotos de hoy</h2>
+    <p>Solo puede buscar si tiene acceso a Fotos: míralo en <strong>Ajustes</strong> ▸ <strong>Acceso a Fotos</strong>. Si diste acceso solo a algunas, ve solo esas. Siempre puedes elegir una de tu galería o hacerla con la cámara.</p>
+    <h2>Se me pasó un día</h2>
+    <p>En <strong>Hoy</strong>, toca el hueco de ayer en la tira de película y complétalo. Para días anteriores, usa <strong>Añadir fotos</strong> en <strong>Vídeos</strong>: cada foto va al día en que se hizo.</p>
+    <h2>Una foto tiene mal la fecha, o quiero quitarla</h2>
+    <p>En <strong>Vídeos</strong>, toca <strong>Ver fotos</strong> y elígela. Ahí puedes cambiarle la fecha, volver a alinearla o quitarla.</p>
+    <h2>Quiero un vídeo de un solo verano</h2>
+    <p>En <strong>Vídeos</strong>, toca las fechas que hay debajo del título y elige de cuándo a cuándo. Es parte de Premium.</p>
+    <h2>Tengo un iPhone nuevo</h2>
+    <p>Tus fotos y vídeos se guardan solo en tu iPhone. Pasan al nuevo cuando transfieres los datos de iPhone a iPhone o restauras una copia de seguridad. No borres la app antes: si la borras, se borra todo lo que hay en ella.</p>
+    <h2>He pagado y Premium no está activo</h2>
+    <p>En <strong>Ajustes</strong>, toca <strong>Restaurar compras</strong>. Tienes que haber entrado con la cuenta de Apple con la que lo compraste.</p>
+    <h2>¿Cómo lo cancelo?</h2>
+    <p>En la app, <strong>Ajustes</strong> ▸ <strong>Gestionar la suscripción</strong>; o en los Ajustes del iPhone, toca tu nombre y luego Suscripciones. Sigues con Premium hasta que acabe el año que pagaste. Borrar la app no lo cancela.</p>
+    <h2>¿Qué pasa con mis fotos si dejo de pagar?</h2>
+    <p>No se borra nada. Vuelven los límites de la versión gratis y, si vuelves a Premium, se abre todo otra vez.</p>
+    <h2>¿Me pueden devolver el dinero?</h2>
+    <p>Las devoluciones las gestiona Apple: pide la tuya en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    <h2>¿Cómo pongo el widget?</h2>
+    <p><strong>Ajustes</strong> ▸ <strong>Widget</strong> lo explica paso a paso. Es parte de Premium.</p>
+    <h2>¿Qué cuenta la app?</h2>
+    <p>Solo lo que tú permitas, y nunca tus fotos. Puedes cambiarlo en <strong>Ajustes</strong> ▸ <strong>Estadísticas anónimas</strong>.</p>
+    <footer><a href="privacy.html#es">Política de privacidad</a></footer>
+  </section>
+
+  <section id="pt-BR" lang="pt-BR">
+    <h1>Ajuda</h1>
+    <p class="lead">Escreva para <a href="mailto:castorsupport@gmail.com">castorsupport@gmail.com</a>. Se algo não estiver funcionando, diga qual é o modelo do seu iPhone e a versão do iOS e, se puder, mande uma captura de tela.</p>
+    <h2>O rosto não está no lugar certo</h2>
+    <p>Em <strong>Flipbook</strong>, pare na foto e toque no botão do canto superior direito. Mova, amplie e gire a foto com os dedos até o rosto encaixar na silhueta e toque em <strong>OK</strong>.</p>
+    <h2>O app não encontra as fotos de hoje</h2>
+    <p>Ele só consegue procurar se tiver acesso às fotos: confira em <strong>Ajustes</strong> ▸ <strong>Acesso às fotos</strong>. Se você liberou só algumas, ele vê só essas. Você sempre pode escolher uma da fototeca ou tirar com a câmera.</p>
+    <h2>Perdi um dia</h2>
+    <p>Em <strong>Hoje</strong>, toque no quadro de ontem na tira de filme e complete. Para dias anteriores, use <strong>Adicionar fotos</strong> em <strong>Vídeos</strong>: cada foto vai para o dia em que foi tirada.</p>
+    <h2>Uma foto está com a data errada, ou quero remover</h2>
+    <p>Em <strong>Vídeos</strong>, toque em <strong>Ver fotos</strong> e escolha a foto. Ali você pode mudar a data, alinhar de novo ou remover.</p>
+    <h2>Quero um vídeo só de um verão</h2>
+    <p>Em <strong>Vídeos</strong>, toque nas datas embaixo do título e escolha de quando a quando. Faz parte do Premium.</p>
+    <h2>Tenho um iPhone novo</h2>
+    <p>Suas fotos e vídeos ficam guardados só no seu iPhone. Eles vão para o novo quando você transfere os dados de iPhone para iPhone ou restaura um backup. Não apague o app antes disso: se apagar, tudo o que está nele é apagado.</p>
+    <h2>Paguei, mas o Premium não está ativo</h2>
+    <p>Em <strong>Ajustes</strong>, toque em <strong>Restaurar compras</strong>. É preciso estar com a Conta Apple usada na compra.</p>
+    <h2>Como cancelo?</h2>
+    <p>No app, <strong>Ajustes</strong> ▸ <strong>Gerenciar a assinatura</strong>; ou, nos Ajustes do iPhone, toque no seu nome e depois em Assinaturas. Você continua com o Premium até o fim do ano que pagou. Apagar o app não cancela.</p>
+    <h2>O que acontece com minhas fotos se eu parar de pagar?</h2>
+    <p>Nada é apagado. Os limites da versão grátis voltam e, se você voltar ao Premium, tudo se abre de novo.</p>
+    <h2>Posso pedir reembolso?</h2>
+    <p>A Apple cuida dos reembolsos: peça o seu em <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    <h2>Como coloco o widget?</h2>
+    <p><strong>Ajustes</strong> ▸ <strong>Widget</strong> explica passo a passo. Faz parte do Premium.</p>
+    <h2>O que o app conta?</h2>
+    <p>Só o que você permitir, e nunca suas fotos. Você pode mudar em <strong>Ajustes</strong> ▸ <strong>Estatísticas anônimas</strong>.</p>
+    <footer><a href="privacy.html#pt-BR">Política de privacidade</a></footer>
+  </section>
+
+  <section id="fr" lang="fr">
+    <h1>Aide</h1>
+    <p class="lead">Écris à <a href="mailto:castorsupport@gmail.com">castorsupport@gmail.com</a>. Si quelque chose ne marche pas, indique le modèle de ton iPhone et la version d’iOS et, si tu peux, ajoute une capture d’écran.</p>
+    <h2>La tête n’est pas au bon endroit</h2>
+    <p>Dans <strong>Flipbook</strong>, arrête-toi sur la photo et touche le bouton en haut à droite. Déplace, agrandis et fais pivoter la photo avec les doigts jusqu’à ce que la tête entre dans la silhouette, puis touche <strong>Terminé</strong>.</p>
+    <h2>L’app ne trouve pas les photos du jour</h2>
+    <p>Elle ne peut chercher que si elle a accès aux photos : vérifie dans <strong>Réglages</strong> ▸ <strong>Accès aux photos</strong>. Si tu n’as donné accès qu’à certaines photos, elle ne voit que celles-là. Tu peux toujours en choisir une dans ta photothèque ou la prendre avec l’appareil photo.</p>
+    <h2>J’ai manqué un jour</h2>
+    <p>Dans <strong>Aujourd’hui</strong>, touche l’image d’hier sur la pellicule et complète-la. Pour les jours plus anciens, utilise <strong>Ajouter des photos</strong> dans <strong>Vidéos</strong> : chaque photo va au jour où elle a été prise.</p>
+    <h2>Une photo a une mauvaise date, ou je veux la retirer</h2>
+    <p>Dans <strong>Vidéos</strong>, touche <strong>Voir les photos</strong> et choisis-la. Tu peux y changer la date, l’aligner à nouveau ou la retirer.</p>
+    <h2>Je veux une vidéo d’un seul été</h2>
+    <p>Dans <strong>Vidéos</strong>, touche les dates sous le titre et choisis de quand à quand. Cela fait partie de Premium.</p>
+    <h2>J’ai un nouvel iPhone</h2>
+    <p>Tes photos et tes vidéos sont conservées uniquement sur ton iPhone. Elles passent sur le nouveau quand tu transfères tes données d’iPhone à iPhone ou que tu restaures une sauvegarde. Ne supprime pas l’app avant : si tu la supprimes, tout ce qu’elle contient est effacé.</p>
+    <h2>J’ai payé, mais Premium n’est pas actif</h2>
+    <p>Dans <strong>Réglages</strong>, touche <strong>Restaurer les achats</strong>. Tu dois être connecté avec le compte Apple utilisé pour l’achat.</p>
+    <h2>Comment annuler ?</h2>
+    <p>Dans l’app, <strong>Réglages</strong> ▸ <strong>Gérer l’abonnement</strong> ; ou, dans les Réglages de l’iPhone, touche ton nom puis Abonnements. Tu gardes Premium jusqu’à la fin de l’année payée. Supprimer l’app n’annule pas l’abonnement.</p>
+    <h2>Que deviennent mes photos si j’arrête de payer ?</h2>
+    <p>Rien n’est supprimé. Les limites de la version gratuite reviennent et, si tu reprends Premium, tout s’ouvre à nouveau.</p>
+    <h2>Puis-je me faire rembourser ?</h2>
+    <p>C’est Apple qui s’en occupe : fais ta demande sur <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    <h2>Comment ajouter le widget ?</h2>
+    <p><strong>Réglages</strong> ▸ <strong>Widget</strong> l’explique pas à pas. Il fait partie de Premium.</p>
+    <h2>Que compte l’app ?</h2>
+    <p>Seulement ce que tu autorises, et jamais tes photos. Tu peux changer d’avis dans <strong>Réglages</strong> ▸ <strong>Statistiques anonymes</strong>.</p>
+    <footer><a href="privacy.html#fr">Politique de confidentialité</a></footer>
+  </section>
+
+  <section id="de" lang="de">
+    <h1>Hilfe</h1>
+    <p class="lead">Schreib an <a href="mailto:castorsupport@gmail.com">castorsupport@gmail.com</a>. Wenn etwas nicht funktioniert, nenn uns dein iPhone-Modell und die iOS-Version und häng, wenn möglich, einen Screenshot an.</p>
+    <h2>Das Gesicht sitzt nicht richtig</h2>
+    <p>Halte in <strong>Daumenkino</strong> bei dem Foto an und tippe oben rechts auf den Knopf. Verschieb, vergrößere und dreh das Foto mit den Fingern, bis das Gesicht in den Umriss passt, und tippe dann auf <strong>Fertig</strong>.</p>
+    <h2>Die App findet die Fotos von heute nicht</h2>
+    <p>Sie kann nur suchen, wenn sie Zugriff auf Fotos hat: Schau in <strong>Einstellungen</strong> ▸ <strong>Fotozugriff</strong> nach. Wenn du nur einzelne Fotos freigegeben hast, sieht sie nur diese. Du kannst immer eins aus der Mediathek wählen oder mit der Kamera aufnehmen.</p>
+    <h2>Ich habe einen Tag verpasst</h2>
+    <p>Tippe in <strong>Heute</strong> auf das Bild von gestern im Filmstreifen und trag es nach. Für ältere Tage nimm <strong>Fotos hinzufügen</strong> in <strong>Videos</strong>: Jedes Foto kommt an den Tag, an dem es aufgenommen wurde.</p>
+    <h2>Ein Foto hat das falsche Datum, oder ich will es entfernen</h2>
+    <p>Tippe in <strong>Videos</strong> auf <strong>Fotos ansehen</strong> und wähl es aus. Dort kannst du das Datum ändern, es neu ausrichten oder es entfernen.</p>
+    <h2>Ich möchte ein Video von nur einem Sommer</h2>
+    <p>Tippe in <strong>Videos</strong> auf das Datum unter dem Titel und wähl aus, von wann bis wann. Das gehört zu Premium.</p>
+    <h2>Ich habe ein neues iPhone</h2>
+    <p>Deine Fotos und Videos sind nur auf deinem iPhone gespeichert. Sie kommen auf das neue, wenn du deine Daten von iPhone zu iPhone überträgst oder ein Backup wiederherstellst. Lösch die App nicht vorher: Damit wird alles gelöscht, was in ihr ist.</p>
+    <h2>Ich habe bezahlt, aber Premium ist nicht aktiv</h2>
+    <p>Tippe in <strong>Einstellungen</strong> auf <strong>Käufe wiederherstellen</strong>. Du musst mit dem Apple Account angemeldet sein, mit dem du es gekauft hast.</p>
+    <h2>Wie kündige ich?</h2>
+    <p>In der App unter <strong>Einstellungen</strong> ▸ <strong>Abo verwalten</strong>, oder tippe in den Einstellungen des iPhone auf deinen Namen und dann auf Abonnements. Du behältst Premium bis zum Ende des bezahlten Jahres. Die App zu löschen kündigt das Abo nicht.</p>
+    <h2>Was passiert mit meinen Fotos, wenn ich nicht mehr zahle?</h2>
+    <p>Es wird nichts gelöscht. Die Grenzen der Gratisversion gelten wieder, und wenn du zu Premium zurückkehrst, öffnet sich alles wieder.</p>
+    <h2>Bekomme ich mein Geld zurück?</h2>
+    <p>Erstattungen übernimmt Apple: Beantrag sie auf <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    <h2>Wie füge ich das Widget hinzu?</h2>
+    <p><strong>Einstellungen</strong> ▸ <strong>Widget</strong> erklärt es Schritt für Schritt. Es gehört zu Premium.</p>
+    <h2>Was zählt die App?</h2>
+    <p>Nur, was du erlaubst, und niemals deine Fotos. Ändern kannst du es in <strong>Einstellungen</strong> ▸ <strong>Anonyme Statistik</strong>.</p>
+    <footer><a href="privacy.html#de">Datenschutzerklärung</a></footer>
+  </section>
+
+  <section id="it" lang="it">
+    <h1>Aiuto</h1>
+    <p class="lead">Scrivi a <a href="mailto:castorsupport@gmail.com">castorsupport@gmail.com</a>. Se qualcosa non funziona, dicci il modello del tuo iPhone e la versione di iOS e, se puoi, aggiungi uno screenshot.</p>
+    <h2>Il muso non è al posto giusto</h2>
+    <p>In <strong>Flipbook</strong>, fermati su quella foto e tocca il pulsante in alto a destra. Sposta, ingrandisci e ruota la foto con le dita finché il muso non entra nella sagoma, poi tocca <strong>Fine</strong>.</p>
+    <h2>L’app non trova le foto di oggi</h2>
+    <p>Può cercare solo se ha accesso alle foto: controlla in <strong>Impostazioni</strong> ▸ <strong>Accesso alle foto</strong>. Se hai dato accesso solo ad alcune, vede solo quelle. Puoi sempre sceglierne una dalla libreria o scattarla con la fotocamera.</p>
+    <h2>Ho saltato un giorno</h2>
+    <p>In <strong>Oggi</strong>, tocca il fotogramma di ieri nella pellicola e completalo. Per i giorni precedenti, usa <strong>Aggiungi foto</strong> in <strong>Video</strong>: ogni foto va al giorno in cui è stata scattata.</p>
+    <h2>Una foto ha la data sbagliata, o voglio toglierla</h2>
+    <p>In <strong>Video</strong>, tocca <strong>Vedi le foto</strong> e sceglila. Lì puoi cambiarle la data, allinearla di nuovo o toglierla.</p>
+    <h2>Voglio un video di una sola estate</h2>
+    <p>In <strong>Video</strong>, tocca le date sotto il titolo e scegli da quando a quando. Fa parte di Premium.</p>
+    <h2>Ho un iPhone nuovo</h2>
+    <p>Le tue foto e i tuoi video sono conservati solo sul tuo iPhone. Passano a quello nuovo quando trasferisci i dati da iPhone a iPhone o ripristini un backup. Non eliminare l’app prima: se la elimini, si cancella tutto quello che contiene.</p>
+    <h2>Ho pagato, ma Premium non è attivo</h2>
+    <p>In <strong>Impostazioni</strong>, tocca <strong>Ripristina acquisti</strong>. Devi aver effettuato l’accesso con l’Apple Account usato per l’acquisto.</p>
+    <h2>Come faccio a disdire?</h2>
+    <p>Nell’app, <strong>Impostazioni</strong> ▸ <strong>Gestisci l’abbonamento</strong>; oppure, nelle Impostazioni dell’iPhone, tocca il tuo nome e poi Abbonamenti. Tieni Premium fino alla fine dell’anno che hai pagato. Eliminare l’app non lo disdice.</p>
+    <h2>Cosa succede alle mie foto se smetto di pagare?</h2>
+    <p>Non si cancella nulla. Tornano i limiti della versione gratuita e, se riprendi Premium, si riapre tutto.</p>
+    <h2>Posso avere un rimborso?</h2>
+    <p>Dei rimborsi si occupa Apple: chiedi il tuo su <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    <h2>Come aggiungo il widget?</h2>
+    <p><strong>Impostazioni</strong> ▸ <strong>Widget</strong> lo spiega passo per passo. Fa parte di Premium.</p>
+    <h2>Cosa conta l’app?</h2>
+    <p>Solo quello che permetti, e mai le tue foto. Puoi cambiarlo in <strong>Impostazioni</strong> ▸ <strong>Statistiche anonime</strong>.</p>
+    <footer><a href="privacy.html#it">Informativa sulla privacy</a></footer>
+  </section>
+
+  <section id="ja" lang="ja">
+    <h1>ヘルプ</h1>
+    <p class="lead">お問い合わせは <a href="mailto:castorsupport@gmail.com">castorsupport@gmail.com</a> まで。うまく動かないときは、iPhoneの機種とiOSのバージョンを、できればスクリーンショットも添えてお知らせください。</p>
+    <h2>顔の位置がずれている</h2>
+    <p><strong>パラパラ</strong>でその写真を表示し、右上のボタンをタップします。顔が輪郭に合うまで指で写真を動かし、拡大し、回転させたら、<strong>完了</strong>をタップしてください。</p>
+    <h2>今日の写真が見つからない</h2>
+    <p>写真へのアクセスを許可すると探せるようになります。<strong>設定</strong> ▸ <strong>写真へのアクセス</strong>をご確認ください。一部の写真だけを許可している場合は、その写真だけが対象です。ライブラリから選ぶことも、カメラで撮ることもいつでもできます。</p>
+    <h2>1日入れ忘れた</h2>
+    <p><strong>今日</strong>で、フィルムの昨日のコマをタップすると入れられます。それより前の日は、<strong>ムービー</strong>の<strong>写真を追加</strong>から追加してください。写真は撮った日に入ります。</p>
+    <h2>日付が違う、または写真を外したい</h2>
+    <p><strong>ムービー</strong>で<strong>写真を見る</strong>をタップし、その写真を選びます。日付の変更、位置の調整、写真の取り外しができます。</p>
+    <h2>ひと夏だけのムービーを作りたい</h2>
+    <p><strong>ムービー</strong>でタイトルの下の日付をタップし、いつからいつまでかを選びます。プレミアムの機能です。</p>
+    <h2>iPhoneを新しくした</h2>
+    <p>写真とムービーはiPhoneの中だけに保存されています。iPhoneからiPhoneへデータを転送するか、バックアップから復元すると、新しいiPhoneに移ります。それまでアプリを削除しないでください。削除すると、中のデータもすべて消えます。</p>
+    <h2>支払ったのにプレミアムにならない</h2>
+    <p><strong>設定</strong>で<strong>購入を復元</strong>をタップしてください。購入に使ったApple Accountでサインインしている必要があります。</p>
+    <h2>解約するには</h2>
+    <p>アプリの<strong>設定</strong> ▸ <strong>サブスクリプションを管理</strong>、またはiPhoneの「設定」で自分の名前をタップし、「サブスクリプション」から解約できます。お支払い済みの1年が終わるまでプレミアムを使えます。アプリを削除しても解約にはなりません。</p>
+    <h2>支払いをやめたら写真はどうなる？</h2>
+    <p>何も削除されません。無料版の範囲に戻るだけで、プレミアムを再開すればまたすべて使えます。</p>
+    <h2>返金してもらえる？</h2>
+    <p>返金はAppleが行います。<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> からお申し込みください。</p>
+    <h2>ウィジェットを追加するには</h2>
+    <p><strong>設定</strong> ▸ <strong>ウィジェット</strong>で順番に説明しています。プレミアムの機能です。</p>
+    <h2>アプリは何を数えている？</h2>
+    <p>許可していただいたことだけで、写真を見ることはありません。<strong>設定</strong> ▸ <strong>匿名の統計</strong>でいつでも変更できます。</p>
+    <footer><a href="privacy.html#ja">プライバシーポリシー</a></footer>
+  </section>
+
+  <section id="ko" lang="ko">
+    <h1>도움말</h1>
+    <p class="lead"><a href="mailto:castorsupport@gmail.com">castorsupport@gmail.com</a>로 메일을 보내 주세요. 잘 안 되는 것이 있으면 iPhone 모델과 iOS 버전을 알려 주시고, 가능하면 스크린샷도 함께 보내 주세요.</p>
+    <h2>얼굴 위치가 맞지 않아요</h2>
+    <p><strong>플립북</strong>에서 그 사진에 멈춘 다음 오른쪽 위 버튼을 탭하세요. 얼굴이 윤곽에 맞을 때까지 손가락으로 사진을 옮기고, 확대하고, 돌린 다음 <strong>완료</strong>를 탭하세요.</p>
+    <h2>오늘 사진을 찾지 못해요</h2>
+    <p>사진 접근을 허용해야 찾을 수 있어요. <strong>설정</strong> ▸ <strong>사진 접근 권한</strong>에서 확인해 보세요. 일부 사진만 허용했다면 그 사진만 볼 수 있어요. 보관함에서 고르거나 카메라로 찍는 것은 언제든지 할 수 있어요.</p>
+    <h2>하루를 놓쳤어요</h2>
+    <p><strong>오늘</strong> 화면의 필름에서 어제 칸을 탭해 채우세요. 더 지난 날은 <strong>영상</strong>의 <strong>사진 추가</strong>에서 넣을 수 있어요. 사진마다 찍은 날에 들어가요.</p>
+    <h2>날짜가 잘못됐거나 사진을 빼고 싶어요</h2>
+    <p><strong>영상</strong>에서 <strong>사진 보기</strong>를 탭하고 사진을 고르세요. 날짜를 바꾸거나, 위치를 다시 맞추거나, 뺄 수 있어요.</p>
+    <h2>한 계절만 담은 영상을 만들고 싶어요</h2>
+    <p><strong>영상</strong>에서 제목 아래의 날짜를 탭하고 기간을 고르세요. 프리미엄 기능이에요.</p>
+    <h2>iPhone을 바꿨어요</h2>
+    <p>사진과 영상은 iPhone에만 저장돼요. iPhone에서 iPhone으로 데이터를 전송하거나 백업을 복원하면 새 iPhone으로 옮겨져요. 그 전에는 앱을 삭제하지 마세요. 삭제하면 앱 안의 모든 것이 지워져요.</p>
+    <h2>결제했는데 프리미엄이 켜지지 않아요</h2>
+    <p><strong>설정</strong>에서 <strong>구매 항목 복원</strong>을 탭하세요. 구매할 때 쓴 Apple 계정으로 로그인되어 있어야 해요.</p>
+    <h2>어떻게 해지하나요?</h2>
+    <p>앱의 <strong>설정</strong> ▸ <strong>구독 관리</strong>에서, 또는 iPhone 설정에서 내 이름을 탭한 다음 구독에서 해지할 수 있어요. 결제한 1년이 끝날 때까지 프리미엄을 쓸 수 있어요. 앱을 삭제해도 해지되지는 않아요.</p>
+    <h2>결제를 그만두면 사진은 어떻게 되나요?</h2>
+    <p>아무것도 삭제되지 않아요. 무료 버전의 한도로 돌아가고, 프리미엄을 다시 시작하면 모두 다시 열려요.</p>
+    <h2>환불받을 수 있나요?</h2>
+    <p>환불은 Apple이 처리해요. <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>에서 신청하세요.</p>
+    <h2>위젯은 어떻게 추가하나요?</h2>
+    <p><strong>설정</strong> ▸ <strong>위젯</strong>에서 차근차근 알려 드려요. 프리미엄 기능이에요.</p>
+    <h2>앱은 무엇을 세나요?</h2>
+    <p>허용한 것만 세고, 사진은 절대 보지 않아요. <strong>설정</strong> ▸ <strong>익명 통계</strong>에서 언제든지 바꿀 수 있어요.</p>
+    <footer><a href="privacy.html#ko">개인정보 처리방침</a></footer>
+  </section>
+
+  <section id="zh-Hant" lang="zh-Hant">
+    <h1>說明</h1>
+    <p class="lead">請寫信到 <a href="mailto:castorsupport@gmail.com">castorsupport@gmail.com</a>。如果有功能無法正常運作，請告訴我們你的 iPhone 機型和 iOS 版本，方便的話也附上螢幕截圖。</p>
+    <h2>臉沒有在正確的位置</h2>
+    <p>在<strong>手翻書</strong>停在那張照片，點右上角的按鈕。用手指移動、放大和旋轉照片，直到臉對準輪廓，再點<strong>完成</strong>。</p>
+    <h2>App 找不到今天的照片</h2>
+    <p>要取得照片權限才能尋找，請在<strong>設定</strong> ▸ <strong>照片取用權限</strong>確認。如果只開放部分照片，它就只看得到那些。你隨時可以從圖庫選一張，或用相機拍。</p>
+    <h2>我漏了一天</h2>
+    <p>在<strong>今天</strong>的底片上點昨天那一格，就能補上。更早的日子，請用<strong>影片</strong>裡的<strong>加入照片</strong>：每張照片都會放到拍攝的那一天。</p>
+    <h2>照片的日期不對，或想移除照片</h2>
+    <p>在<strong>影片</strong>點<strong>查看照片</strong>，再選那張照片。你可以更改日期、重新對齊或移除。</p>
+    <h2>我想要只有一個夏天的影片</h2>
+    <p>在<strong>影片</strong>點標題下方的日期，選擇從何時到何時。這是 Premium 的功能。</p>
+    <h2>我換了新 iPhone</h2>
+    <p>你的照片和影片只儲存在 iPhone 上。從 iPhone 直接轉移資料，或從備份回復時，就會搬到新的 iPhone。在那之前請不要刪除 App：一旦刪除，裡面的內容會全部消失。</p>
+    <h2>我付了錢，但 Premium 沒有啟用</h2>
+    <p>在<strong>設定</strong>點<strong>恢復購買項目</strong>。你必須登入購買時使用的 Apple 帳號。</p>
+    <h2>如何取消？</h2>
+    <p>在 App 的<strong>設定</strong> ▸ <strong>管理訂閱</strong>，或在 iPhone 的「設定」點你的名字，再點「訂閱項目」。在已付費的一年結束前，你仍可使用 Premium。刪除 App 不會取消訂閱。</p>
+    <h2>如果我不再付費，照片會怎麼樣？</h2>
+    <p>什麼都不會刪除，只是恢復免費版的限制。如果重新使用 Premium，一切又會打開。</p>
+    <h2>可以退款嗎？</h2>
+    <p>退款由 Apple 處理，請到 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> 申請。</p>
+    <h2>如何加入小工具？</h2>
+    <p><strong>設定</strong> ▸ <strong>小工具</strong>有逐步說明。這是 Premium 的功能。</p>
+    <h2>App 會計算什麼？</h2>
+    <p>只計算你允許的項目，而且絕不包含你的照片。你可以在<strong>設定</strong> ▸ <strong>匿名統計</strong>更改。</p>
+    <footer><a href="privacy.html#zh-Hant">隱私權政策</a></footer>
+  </section>
+
+  <section id="nl" lang="nl">
+    <h1>Hulp</h1>
+    <p class="lead">Schrijf naar <a href="mailto:castorsupport@gmail.com">castorsupport@gmail.com</a>. Werkt er iets niet, vertel ons dan welk iPhone-model en welke iOS-versie je hebt, en stuur als het kan een schermafbeelding mee.</p>
+    <h2>De kop zit niet op de goede plek</h2>
+    <p>Stop in <strong>Flipboek</strong> bij die foto en tik op de knop rechtsboven. Verplaats, vergroot en draai de foto met je vingers tot de kop in het silhouet past en tik dan op <strong>Gereed</strong>.</p>
+    <h2>De app vindt de foto’s van vandaag niet</h2>
+    <p>Zoeken kan alleen met toegang tot je foto’s: kijk bij <strong>Instellingen</strong> ▸ <strong>Toegang tot foto’s</strong>. Heb je maar een deel van je foto’s vrijgegeven, dan ziet de app alleen die. Je kunt er altijd een uit je bibliotheek kiezen of er een maken met de camera.</p>
+    <h2>Ik heb een dag gemist</h2>
+    <p>Tik in <strong>Vandaag</strong> op het beeldje van gisteren in de filmstrook en vul het aan. Voor eerdere dagen gebruik je <strong>Foto’s toevoegen</strong> in <strong>Filmpjes</strong>: elke foto komt op de dag waarop hij is gemaakt.</p>
+    <h2>Een foto heeft de verkeerde datum, of ik wil hem weghalen</h2>
+    <p>Tik in <strong>Filmpjes</strong> op <strong>Bekijk foto’s</strong> en kies de foto. Daar kun je de datum wijzigen, hem opnieuw uitlijnen of hem weghalen.</p>
+    <h2>Ik wil een filmpje van maar één zomer</h2>
+    <p>Tik in <strong>Filmpjes</strong> op de datums onder de titel en kies van wanneer tot wanneer. Dit hoort bij Premium.</p>
+    <h2>Ik heb een nieuwe iPhone</h2>
+    <p>Je foto’s en filmpjes staan alleen op je iPhone. Ze gaan mee naar de nieuwe als je je gegevens van iPhone naar iPhone overzet of een reservekopie terugzet. Verwijder de app niet eerder: dan verdwijnt alles wat erin staat.</p>
+    <h2>Ik heb betaald, maar Premium is niet actief</h2>
+    <p>Tik in <strong>Instellingen</strong> op <strong>Herstel aankopen</strong>. Je moet zijn ingelogd met het Apple Account waarmee je het hebt gekocht.</p>
+    <h2>Hoe zeg ik op?</h2>
+    <p>In de app via <strong>Instellingen</strong> ▸ <strong>Beheer het abonnement</strong>, of tik in de Instellingen van je iPhone op je naam en dan op Abonnementen. Je houdt Premium tot het eind van het jaar waarvoor je hebt betaald. Met het verwijderen van de app zeg je niet op.</p>
+    <h2>Wat gebeurt er met mijn foto’s als ik stop met betalen?</h2>
+    <p>Er wordt niets verwijderd. De grenzen van de gratis versie komen terug, en als je weer Premium neemt, gaat alles weer open.</p>
+    <h2>Kan ik mijn geld terugkrijgen?</h2>
+    <p>Apple regelt terugbetalingen: vraag die aan op <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    <h2>Hoe zet ik de widget op mijn scherm?</h2>
+    <p><strong>Instellingen</strong> ▸ <strong>Widget</strong> legt het stap voor stap uit. Hij hoort bij Premium.</p>
+    <h2>Wat telt de app?</h2>
+    <p>Alleen wat jij toestaat, en nooit je foto’s. Je kunt het wijzigen bij <strong>Instellingen</strong> ▸ <strong>Anonieme statistieken</strong>.</p>
+    <footer><a href="privacy.html#nl">Privacybeleid</a></footer>
+  </section>
+</main>
+<script>
+  // Enseña solo el idioma del navegador o el que se elija.
+  const sections = [...document.querySelectorAll("section")], links = [...document.querySelectorAll("nav a")];
+  const find = code => sections.find(s => s.id.toLowerCase() === code) ?? sections.find(s => s.id.split("-")[0].toLowerCase() === code.split("-")[0]);
+  const show = () => {
+    const wanted = [decodeURIComponent(location.hash.slice(1)), ...navigator.languages].filter(Boolean).map(code => find(code.toLowerCase())).find(Boolean) ?? sections[0];
+    sections.forEach(s => s.hidden = s !== wanted);
+    links.forEach(a => a.hash === "#" + wanted.id ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
+    document.documentElement.lang = wanted.id;
+    document.title = "Furlapse · " + wanted.querySelector("h1").textContent;
+  };
+  links.forEach(a => a.addEventListener("click", event => {
+    event.preventDefault();
+    history.replaceState(null, "", a.hash);
+    show();
+  }));
+  show();
+</script>
+</body>
+</html>
